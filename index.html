@@ -463,7 +463,7 @@ async function fetchRealStations(lat, lng) {
   document.getElementById('station-list').innerHTML = `<div class="loading"><div class="spinner"></div> Fetching nearby stations...</div>`;
 
   try {
-    const url = `https://api.openchargemap.io/v3/poi/?output=json&latitude=${lat}&longitude=${lng}&distance=10&distanceunit=KM&maxresults=30&compact=true&verbose=false&key=undefined`;
+    const url = `https://api.openchargemap.io/v3/poi/?output=json&latitude=${lat}&longitude=${lng}&distance=10&distanceunit=KM&maxresults=30&compact=true&verbose=false&key=228840a5-a770-4128-9e09-09ee4e912aee`;
     const res = await fetch(url);
     if (!res.ok) throw new Error('API error');
     const data = await res.json();
